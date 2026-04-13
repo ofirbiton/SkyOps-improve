@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d2f87007.css",
+    "main.js": "/static/js/main.8d61b56e.js",
+    "static/media/skyops logo.png": "/static/media/skyops logo.51000843cee8058c233c.png",
+    "index.html": "/index.html",
+    "main.d2f87007.css.map": "/static/css/main.d2f87007.css.map",
+    "main.8d61b56e.js.map": "/static/js/main.8d61b56e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d2f87007.css",
+    "static/js/main.8d61b56e.js"
+  ]
+}
